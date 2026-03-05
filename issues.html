@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Issues - Library</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="topbar">
+    <div class="brand">Rixi Lab • Library</div>
+    <div class="navlinks">
+      <a href="index.html">Dashboard</a>
+      <a href="books.html">Books</a>
+      <a href="members.html">Members</a>
+      <a href="issues.html" class="active">Issues</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="panel">
+      <h2>Issue / Return</h2>
+      <div class="controls">
+        <select id="issueBookSelect"></select>
+        <select id="issueMemberSelect"></select>
+        <input type="date" id="issueDate" />
+        <input type="date" id="dueDate" />
+        <button id="issueBtn" class="btn">Issue</button>
+      </div>
+
+      <h3 style="margin-top:12px">Active Issues</h3>
+      <table id="issuesTable">
+        <thead><tr><th>Book</th><th>Member</th><th>Issued</th><th>Due</th><th>Actions</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

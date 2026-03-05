@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Library Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="topbar">
+    <div class="brand">Rixi Lab • Library</div>
+    <div class="navlinks">
+      <a href="index.html" class="active">Dashboard</a>
+      <a href="books.html">Books</a>
+      <a href="members.html">Members</a>
+      <a href="issues.html">Issues</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="cards">
+      <div class="card"><div class="label">Total Books</div><div id="statBooks" class="value">0</div></div>
+      <div class="card"><div class="label">Total Members</div><div id="statMembers" class="value">0</div></div>
+      <div class="card"><div class="label">Active Issues</div><div id="statIssues" class="value">0</div></div>
+      <div class="card"><div class="label">Available</div><div id="statAvailable" class="value">0</div></div>
+    </section>
+
+    <section class="layout">
+      <div class="panel">
+        <h3>Recently Added Books</h3>
+        <table id="recentBooks">
+          <thead><tr><th>Title</th><th>Author</th><th>Avail</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <aside class="panel small-panel">
+        <h3>Quick Add</h3>
+        <input id="quickTitle" placeholder="Book title" />
+        <input id="quickAuthor" placeholder="Author" />
+        <button id="quickAddBook" class="btn">Add Book</button>
+        <hr/>
+        <input id="quickMember" placeholder="Member name" />
+        <button id="quickAddMember" class="btn secondary">Add Member</button>
+      </aside>
+    </section>
+
+    <section class="panel" style="margin-top:14px">
+      <h3>Active Issues</h3>
+      <table id="activeIssues">
+        <thead><tr><th>Book</th><th>Member</th><th>Issued</th><th>Due</th><th></th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

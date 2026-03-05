@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Members - Library</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="topbar">
+    <div class="brand">Rixi Lab • Library</div>
+    <div class="navlinks">
+      <a href="index.html">Dashboard</a>
+      <a href="books.html">Books</a>
+      <a href="members.html" class="active">Members</a>
+      <a href="issues.html">Issues</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="panel">
+      <h2>Members</h2>
+      <div class="controls">
+        <input id="memberName" placeholder="Member name" />
+        <input id="memberEmail" placeholder="Email (optional)" />
+        <button id="addMemberBtn" class="btn">Add Member</button>
+      </div>
+      <table id="membersTable" style="margin-top:12px">
+        <thead><tr><th>ID</th><th>Name</th><th>Email</th><th>Actions</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
